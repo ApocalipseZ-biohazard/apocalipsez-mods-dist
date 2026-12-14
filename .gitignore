@@ -1,0 +1,9 @@
+*.jar
+*.jar.enc
+*.pem
+*.key
+*.bin
+.env*
+*.secrets.json
+publisher-private.json
+licenses.json
